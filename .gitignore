@@ -1,0 +1,19 @@
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+*.test
+*.out
+
+# Dependency dirs
+# vendor/
+
+go.work
+myai
+.env
+.idea/
+.vscode/
+*.swp
+*.swo
